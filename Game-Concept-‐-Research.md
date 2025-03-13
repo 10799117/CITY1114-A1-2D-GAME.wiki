@@ -6,6 +6,12 @@ Basing off the theme of Neighbourhood, I've decided to look at games that fit th
 
 The games I'm focusing on that incorporate these systems whilst fitting the genre are Stardew Valley, Fields of Mistria and Bear and Breakfast.
 
+## Market Research
+Looking at the games that fit within the cosy genre, they seem to all follow a specific artistic direction and have typical conventions found within all of them. Adhering to these conventions whilst finding a way to stand out to protentional players is key to building a player base off an already existing fanbase.
+
+ 
+
+
 ## Game Comparison Research
 
 ### Day/Night System
