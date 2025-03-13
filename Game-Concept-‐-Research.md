@@ -4,16 +4,22 @@
 
 Basing off the theme of Neighbourhood, I've decided to look at games that fit the simulation/management genre, games that are considered to be cosy games. I want to specifically consider how different aspects of the gameplay can be replicated and reproduced within my own game. These systems are the day/night system and a main menu, along with how the player character sprite looks in theme games.
 
-## Stardew Valley
-The first game I'm looking at is Stardew Valley and how the 3 feature that I will develop are shown in the game.
+The games I'm focusing on that incorporate these systems whilst fitting the genre are Stardew Valley, Fields of Mistria and Bear and Breakfast.
+
 
 ### Day/Night System
 
 ![image](https://github.com/user-attachments/assets/469aa984-ab8e-400e-aff0-356b091cce2d)
-![image](https://github.com/user-attachments/assets/25b64153-50b5-4b83-9776-ef12cf993708)
+![image](https://github.com/user-attachments/assets/7a639bf5-33c6-4dcb-af06-c4cebebf8a3c)
+
+
 
 The developer uses a difference in sprite colour to indicate a change between day and night within the in-game world, so moving forward I will need to have a background that can change from day to noon and then night or set up 2D lighting that changes within Unity.
 
 ### Main Menu
 ![image](https://github.com/user-attachments/assets/a0d99f9c-d697-4b77-a57f-648ebb464fa7)
-The Main Menu features a New save, Load Save, Option and Exit button. These features are key for the creation of the main menu as its the UI the player will interact wit too start the game.
+
+The Main Menu features a New save, Load Save, Option and Exit button. These features are key for the creation of the main menu as its the UI the player will interact with to start the game.
+
+
+
