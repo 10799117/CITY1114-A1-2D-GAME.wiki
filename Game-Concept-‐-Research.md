@@ -17,7 +17,7 @@ The developers uses a difference in sprite colour to indicate a change between d
 ### Main Menu
 ![image](https://github.com/user-attachments/assets/a0d99f9c-d697-4b77-a57f-648ebb464fa7)
 
-The Main Menu features a New save, Load Save, Option and Exit button. These features are key for the creation of the main menu as its the UI the player will interact with to start the game.
+This example is of the main menu used in Stardew Valley; the Main Menu features a New save, Load Save, Option and Exit button. These features are key for the creation of the main menu as its the UI the player will interact with to start the game. UI design will need to carefully be taken into account when moving forward with designing my game as the UI is what the player looks at the most - a bad UI can put someone off a game altogether. 
 
 
 
