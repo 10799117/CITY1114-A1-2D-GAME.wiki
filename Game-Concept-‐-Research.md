@@ -6,6 +6,7 @@ Basing off the theme of Neighbourhood, I've decided to look at games that fit th
 
 The games I'm focusing on that incorporate these systems whilst fitting the genre are Stardew Valley, Fields of Mistria and Bear and Breakfast.
 
+## Game Comparison Research
 
 ### Day/Night System
 
@@ -23,7 +24,9 @@ This example is of the main menu used in Stardew Valley; the Main Menu features 
 
 ![image](https://github.com/user-attachments/assets/b3440998-40c9-4fd9-9731-4ed0a8439b8f)
 
-Fields of Mistria includes a very simplistic character sprite, made up of a few pixels that matches the overall art style of the game
+Fields of Mistria includes a very simplistic character sprite, made up of a few pixels that matches the overall art style of the game. Having the character be a more simplices design compared to other aspects of the game will save me time in the long run, as well as allowing the player to have a bit more imagination with how the character looks to them in their head.
+
+
 
 
 
