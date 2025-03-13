@@ -19,5 +19,11 @@ The developers uses a difference in sprite colour to indicate a change between d
 
 This example is of the main menu used in Stardew Valley; the Main Menu features a New save, Load Save, Option and Exit button. These features are key for the creation of the main menu as its the UI the player will interact with to start the game. UI design will need to carefully be taken into account when moving forward with designing my game as the UI is what the player looks at the most - a bad UI can put someone off a game altogether. 
 
+### Player Character Sprite
+
+![image](https://github.com/user-attachments/assets/b3440998-40c9-4fd9-9731-4ed0a8439b8f)
+
+Fields of Mistria includes a very simplistic character sprite, made up of a few pixels that matches the overall art style of the game
+
 
 
