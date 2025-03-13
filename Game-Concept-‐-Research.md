@@ -9,12 +9,10 @@ The games I'm focusing on that incorporate these systems whilst fitting the genr
 
 ### Day/Night System
 
-![image](https://github.com/user-attachments/assets/469aa984-ab8e-400e-aff0-356b091cce2d)
 ![image](https://github.com/user-attachments/assets/7a639bf5-33c6-4dcb-af06-c4cebebf8a3c)
 
-
-
-The developer uses a difference in sprite colour to indicate a change between day and night within the in-game world, so moving forward I will need to have a background that can change from day to noon and then night or set up 2D lighting that changes within Unity.
+This is the in game day/night cycle that Bear and Breakfast uses to indicate to the player the time of day whilst playing the game. These in game days last around 20 minutes, with the world's colour shifting from a lighter to a darker hue to show this change.
+The developers uses a difference in sprite colour to indicate a change between day and night within the in-game world, so moving forward I will need to have a background that can change from day to noon and then night or set up 2D lighting that changes within Unity.
 
 ### Main Menu
 ![image](https://github.com/user-attachments/assets/a0d99f9c-d697-4b77-a57f-648ebb464fa7)
