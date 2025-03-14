@@ -9,7 +9,7 @@ The games I'm focusing on that incorporate these systems whilst fitting the genr
 ## Market Research
 Looking at the games that fit within the cosy genre, they seem to all follow a specific artistic direction and have typical conventions found within all of them. Adhering to these conventions whilst finding a way to stand out to protentional players is key to building a player base off an already existing fanbase.
 
-The three games I'm looking at have both similarities and differences, with two of the games following a 2d Pixel art style and the other (Bear and Breakfast) having a soft cartoon art style that still adheres to the cosy conventions.
+The three games I'm looking at have both similarities and differences, with two of the games following a 2d Pixel art style and the other (Bear and Breakfast) having a soft cartoon art style that still adheres to the cosy conventions. These games typically include a farming aspect, NPC interaction and a day/night system that shows the passing of days within the in game world (These days usually range from 20-30 minutes in real life). 
 
  
 
