@@ -21,3 +21,29 @@ In order to incorporate the player movement I need functional colliders and a wo
 
 
 
+## Working NPC
+
+The npc will need to be a sprite with a dialogue script attached to it that allows for UI elements to appear and function when a key is pressed.
+
+### NPC Flowchart
+![NPC drawio (2)](https://github.com/user-attachments/assets/a1ff93ed-977a-4e63-8c7e-fa61d0fe9135)
+
+### NPC Pseudocode
+
+## Day/Night Cycle
+
+
+### Day/Night Cycle Flowchart
+![DayNightCycle drawio](https://github.com/user-attachments/assets/8c1cfe40-08e0-4aa3-896b-db10b706fb94)
+
+
+UI Development
+
+### Main Menu Flowchart
+![Menu drawio](https://github.com/user-attachments/assets/17bfb8f1-b574-47cc-89de-35c1e647ed0e)
+
+
+### Pause Menu Flowchart
+![Pause drawio](https://github.com/user-attachments/assets/b2f5f4a8-5213-496b-8e1c-6ec877c46837)
+
+
