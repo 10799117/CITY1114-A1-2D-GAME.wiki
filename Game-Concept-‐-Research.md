@@ -4,14 +4,18 @@
 
 Basing off the theme of Neighbourhood, I've decided to look at games that fit the simulation/management genre, games that are considered to be cosy games. I want to specifically consider how different aspects of the gameplay can be replicated and reproduced within my own game. These systems are the day/night system and a main menu, along with how the player character sprite looks in theme games.
 
-The games I'm focusing on that incorporate these systems whilst fitting the genre are Stardew Valley, Fields of Mistria and Bear and Breakfast.
+The games I'm focusing on that incorporate these systems whilst fitting the genre are _Stardew Valley (2016)_, _Fields of Mistria (2024)_ and _Bear and Breakfast (2022)_.
 
 ## Market Research
 Looking at the games that fit within the cosy genre, they seem to all follow a specific artistic direction and have typical conventions found within all of them. Adhering to these conventions whilst finding a way to stand out to protentional players is key to building a player base off an already existing fanbase.
 
-The three games I'm looking at have both similarities and differences, with two of the games following a 2d Pixel art style and the other (Bear and Breakfast) having a soft cartoon art style that still adheres to the cosy conventions. These games typically include a farming aspect, NPC interaction and a day/night system that shows the passing of days within the in game world (These days usually range from 20-30 minutes in real life). 
+The three games I'm looking at have both similarities and differences, with two of the games following a 2d Pixel art style and the other (Bear and Breakfast) having a soft cartoon art style that still adheres to the cosy conventions. These games typically include a farming aspect, NPC interaction and a day/night system that shows the passing of days within the in game world (These days usually range from 20-30 minutes in real life). The UI these games use usually sticks to a regular format, including a menu, pause button and a way to navigate from the game back to the menu along with options and being able to quit to desktop within the program.
 
- 
+The stories included in these games ranges from running some form of a business (farm/bed and breakfast), helping neighbours with their problems and improving the in game world. To stand out, I want the player to be joining in when things already seem pretty good. I like the idea of joining a community and finding your bearings in a somewhat already thriving place, being able to join that seamlessly. 
+There's a general convention of fantasy within these games, from anthropomorphic animals to actual fantasy creatures like dragons being characters. I want my game to apply to these conventions by having the player be a witch and having an NPC the player can talk to who is a cat.
+
+
+***
 
 
 ## Game Comparison Research
