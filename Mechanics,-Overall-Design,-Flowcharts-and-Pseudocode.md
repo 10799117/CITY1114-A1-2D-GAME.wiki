@@ -19,6 +19,64 @@ In order to incorporate the player movement I need functional colliders and a wo
 
 ### Movement Pseudocode
 
+START PlayerMovement Script
+
+DECLARE variables:
+  moveSpeed (speed of movement)
+  isMoving (whether the player is moving)
+  input (player movement input)
+  animator (handles animations)
+  solidObjectsLayer (layer for obstacles)
+
+FUNCTION Awake()
+    GET animator
+END FUNCTION
+
+FUNCTION Update()
+    IF player is not moving THEN
+        GET input (horizontal and vertical)
+
+        IF input is horizontal ONLY THEN
+            RESET vertical input
+        END IF
+
+        IF input is not zero (player wants to move) THEN
+            SET animation direction
+
+            SET target position based on input
+
+            IF target is walkable THEN
+                MOVE player to target
+            END IF
+        END IF
+    END IF
+
+    UPDATE animation (isMoving)
+END FUNCTION
+
+FUNCTION Move(target position)
+    SET isMoving to true
+
+    WHILE player hasn't reached target
+        MOVE towards target
+        WAIT for next frame
+    END WHILE
+
+    SET player position to target
+    SET isMoving to false
+END FUNCTION
+
+FUNCTION IsWalkable(target position)
+    IF there's an obstacle at target THEN
+        RETURN false
+    ELSE
+        RETURN true
+END FUNCTION
+
+END PlayerMovement Script
+
+
+***
 
 
 
@@ -31,11 +89,141 @@ The npc will need to be a sprite with a dialogue script attached to it that allo
 
 ### NPC Pseudocode
 
+START NPC Script
+
+DECLARE variables:
+  dialoguePanel (UI panel for text)
+  dialogueText (UI text for dialogue)
+  dialogue (list of dialogue lines)
+  index (current line of dialogue)
+  contButton (button to continue)
+  wordSpeed (speed of typing)
+  playerIsClose (whether player is near NPC)
+
+FUNCTION Update()
+    IF space is pressed and player is close THEN
+        IF dialoguePanel is visible THEN
+            CLEAR text
+        ELSE
+            SHOW dialoguePanel
+            START typing text
+        END IF
+    END IF
+
+    IF text is finished THEN
+        SHOW continue button
+    END IF
+END FUNCTION
+
+FUNCTION clearText()
+    CLEAR dialogue text
+    RESET index to 0
+    HIDE dialoguePanel
+END FUNCTION
+
+FUNCTION typing()
+    FOR each letter in current dialogue
+        ADD letter to text
+        WAIT for wordSpeed
+    END FOR
+END FUNCTION
+
+FUNCTION nextLine()
+    HIDE continue button
+
+    IF there is more dialogue THEN
+        MOVE to next line
+        CLEAR text
+        START typing next line
+    ELSE
+        CLEAR all text
+    END IF
+END FUNCTION
+
+FUNCTION OnTriggerEnter(other)
+    IF other is player THEN
+        SET playerIsClose to true
+    END IF
+END FUNCTION
+
+FUNCTION OnTriggerExit(other)
+    IF other is player THEN
+        SET playerIsClose to false
+        CLEAR text
+    END IF
+END FUNCTION
+
+END NPC Script
+
+
+***
+
+
 ## Day/Night Cycle
 
 
 ### Day/Night Cycle Flowchart
 ![DayNightCycle drawio](https://github.com/user-attachments/assets/8c1cfe40-08e0-4aa3-896b-db10b706fb94)
+
+
+### Day/Night Cycle Pseudocode
+START DayNightScript
+
+DECLARE variables:
+  timeDisplay (shows time on screen)
+  dayDisplay (shows current day on screen)
+  ppv (controls visual effects)
+  tick (how fast time passes)
+  seconds, mins, hours, days (track the time)
+
+SET days = 1
+
+FUNCTION Start()
+    GET ppv from the game object
+END FUNCTION
+
+FUNCTION FixedUpdate()
+    CALL UpdateTime()
+    CALL ShowTime()
+END FUNCTION
+
+FUNCTION UpdateTime()
+    ADD tick to seconds
+
+    IF seconds >= 60 THEN
+        RESET seconds
+        ADD 1 to mins
+    END IF
+
+    IF mins >= 60 THEN
+        RESET mins
+        ADD 1 to hours
+    END IF
+
+    IF hours >= 24 THEN
+        RESET hours
+        ADD 1 to days
+    END IF
+
+    CALL AdjustPPV()
+END FUNCTION
+
+FUNCTION AdjustPPV()
+    IF hours is between 21 and 22 THEN
+        CHANGE ppv based on minutes
+    END IF
+
+    IF hours is between 6 and 7 THEN
+        CHANGE ppv in opposite way based on minutes
+    END IF
+END FUNCTION
+
+FUNCTION ShowTime()
+    UPDATE timeDisplay with hours and minutes
+    UPDATE dayDisplay with current day number
+END FUNCTION
+
+END DayNightScript
 
 
 UI Development
