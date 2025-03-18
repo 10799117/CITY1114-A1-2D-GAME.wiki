@@ -21,6 +21,7 @@ In order to incorporate the player movement I need functional colliders and a wo
 
 
 
+
 ## Working NPC
 
 The npc will need to be a sprite with a dialogue script attached to it that allows for UI elements to appear and function when a key is pressed.
