@@ -226,13 +226,59 @@ END FUNCTION
 END DayNightScript
 
 
+***
+
+
 UI Development
 
 ### Main Menu Flowchart
 ![Menu drawio](https://github.com/user-attachments/assets/17bfb8f1-b574-47cc-89de-35c1e647ed0e)
+
+### Main Menu Pseudocode
+START MainMenu Script
+
+FUNCTION PlayGame()
+    LOAD the "BaseLevel" scene
+END FUNCTION
+
+FUNCTION QuitGame()
+    CLOSE the game
+END FUNCTION
+
+END MainMenu Script
 
 
 ### Pause Menu Flowchart
 ![Pause drawio](https://github.com/user-attachments/assets/b2f5f4a8-5213-496b-8e1c-6ec877c46837)
 
 
+### Pause Menu Pseudocode
+
+START PauseMenu Script
+
+DECLARE variables:
+  pauseMenu (UI panel for pause)
+
+FUNCTION Pause()
+    SHOW pause menu
+    STOP the game
+END FUNCTION
+
+FUNCTION Home()
+    GO to Main Menu
+    RESUME the game
+END FUNCTION
+
+FUNCTION Resume()
+    HIDE pause menu
+    RESUME the game
+END FUNCTION
+
+FUNCTION Restart()
+    RESTART current scene
+    RESUME the game
+END FUNCTION
+
+END PauseMenu Script
+
+***
