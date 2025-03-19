@@ -10,6 +10,7 @@ The assets I will need for this game include
    -  Birch
    -  Oak
 * Bushes
+* Boulders
 * Border Grass 
    -  Used to form a wall around the game space that looks natural
 * NPC Character Sprite
